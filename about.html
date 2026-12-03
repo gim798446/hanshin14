@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <title>소개 | 김동건의 포트폴리오</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <link rel="canonical" href="https://gim798446.github.io/Hs_14/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="김동건의 포트폴리오">
+  <meta property="og:description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <meta property="og:image" content="https://gim798446.github.io/Hs_14/og-image.png">
+  <meta property="og:url" content="https://gim798446.github.io/Hs_14/about.html">
+  <meta property="og:site_name" content="김동건의 포트폴리오">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script>try{const t=localStorage.getItem('portfolio-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body id="top">
+<div class="wrap">
+  <header class="header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="로고"> MY PORTFOLIO.</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="about.html">소개</a><a href="index.html#projects">만든 것</a><a href="index.html#skills">사용 기술</a>
+      <button class="theme" id="themeBtn" type="button" aria-label="다크 모드 켜기" aria-pressed="false">☾</button>
+    </nav>
+  </header>
+  <main><div class="intro"><div><p class="eyebrow">ABOUT ME</p><h1>나를 소개합니다.</h1></div></div><div class="bento"><section class="card about-page"><div class="avatar" aria-hidden="true">DG.</div><h2>김동건</h2><p>한신대 AI·SW계열 1학년입니다.</p><p>이 웹사이트는 HTML·CSS·JavaScript로 만든 한 학기의 결과물을 모아 소개하는 첫 웹사이트입니다.</p><div class="tags"><a class="tag" href="index.html">홈으로 돌아가기</a></div></section></div></main>
+  <footer><span>© 2026 김동건</span><a href="#top">맨 위로 ↑</a></footer>
+</div>
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  function syncTheme() {
+    const dark = root.dataset.theme === 'dark';
+    themeBtn.textContent = dark ? '☀' : '☾';
+    themeBtn.setAttribute('aria-label', dark ? '라이트 모드 켜기' : '다크 모드 켜기');
+    themeBtn.setAttribute('aria-pressed', String(dark));
+  }
+  syncTheme();
+  themeBtn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch(e) {}
+    syncTheme();
+  });
+</script>
+</body>
+</html>

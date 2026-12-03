@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <title>김동건의 포트폴리오</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <link rel="canonical" href="https://gim798446.github.io/Hs_14/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="김동건의 포트폴리오">
+  <meta property="og:description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <meta property="og:image" content="https://gim798446.github.io/Hs_14/og-image.png">
+  <meta property="og:url" content="https://gim798446.github.io/Hs_14/">
+  <meta property="og:site_name" content="김동건의 포트폴리오">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script>try{const t=localStorage.getItem('portfolio-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body id="top">
+<div class="wrap">
+  <header class="header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="로고"> MY PORTFOLIO.</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="about.html">소개</a><a href="index.html#projects">만든 것</a><a href="index.html#skills">사용 기술</a>
+      <button class="theme" id="themeBtn" type="button" aria-label="다크 모드 켜기" aria-pressed="false">☾</button>
+    </nav>
+  </header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">WEB PROGRAMMING / 2026</p><h1>김동건의 포트폴리오</h1></div><span class="edition">SEMESTER · 01</span></div>
+    <div class="bento">
+      <section class="card hero span8">
+        <div class="label">HELLO, WORLD! <span class="number">01 / ABOUT</span></div>
+        <div><h2>나의 웹프로그래밍<br><span>한 학기</span></h2><p>HTML·CSS·JavaScript로 만든 것을 모았습니다.</p></div>
+        <div class="hero-bottom"><a class="primary" href="#projects">내 결과물 보기 ↗</a></div>
+      </section>
+      <section class="card profile">
+        <div><div class="label">PROFILE <span class="number">02</span></div><div class="avatar" aria-hidden="true">DG.</div><h2>김동건</h2><p class="role">AI · SW Student</p></div>
+        <div class="profile-meta"><div><strong>학교</strong> 한신대학교</div><div><strong>전공</strong> AI·SW계열</div><div><strong>학년</strong> 1학년</div><a href="about.html">자세한 소개 ↗</a></div>
+      </section>
+      <section class="card projects" id="projects">
+        <div class="label">SELECTED WORK <span class="number">03</span></div>
+        <div class="section-top"><div><h2>만든 것</h2><p>한 학기 동안의 웹프로그래밍 결과물.</p></div></div>
+        <ul class="project-grid">
+          <li class="project"><div class="project-art art1" aria-hidden="true"><strong>HTML + CSS</strong></div><div class="project-body"><span class="project-type">01 · HTML · CSS</span><h3>나의 소개 카드</h3><p>HTML·CSS</p></div></li>
+          <li class="project"><div class="project-art art2" aria-hidden="true"><div class="mock"><span></span><span></span><span></span></div></div><div class="project-body"><span class="project-type">02 · RESPONSIVE</span><h3>반응형 카드 목록</h3><p>Flexbox·Grid</p></div></li>
+          <li class="project"><div class="project-art art3" aria-hidden="true"><strong>A+ / B+</strong></div><div class="project-body"><span class="project-type">03 · JAVASCRIPT</span><h3>JavaScript 과제 ① — 우리 반 성적표</h3><p>성적표 과제</p></div></li>
+          <li class="project"><div class="project-art art4" aria-hidden="true"><strong>✓ TO DO</strong></div><div class="project-body"><span class="project-type">04 · JAVASCRIPT</span><h3>JavaScript 과제 ② — 할 일 목록 앱</h3><p>할 일 목록 과제</p></div></li>
+        </ul>
+      </section>
+      <section class="card span8" id="skills"><div class="label">TECH STACK <span class="number">04</span></div><h2>사용 기술</h2><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div><ul class="skill-list"><li>HTML5 (시맨틱 마크업)</li><li>CSS3 (Flexbox, Grid, 미디어쿼리)</li><li>JavaScript (배열 메서드, DOM, 이벤트)</li><li>GitHub Pages 배포</li></ul></section>
+      <section class="card quote"><div class="label">WEB PORTFOLIO <span class="number">05</span></div><div><div class="quote-mark" aria-hidden="true">“</div><h2>첫 웹사이트,<br>첫 시작.</h2><p>한 학기의 배움을 기록합니다.</p></div></section>
+    </div>
+  </main>
+  <footer><span>© 2026 김동건</span><a href="#top">맨 위로 ↑</a></footer>
+</div>
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  function syncTheme() {
+    const dark = root.dataset.theme === 'dark';
+    themeBtn.textContent = dark ? '☀' : '☾';
+    themeBtn.setAttribute('aria-label', dark ? '라이트 모드 켜기' : '다크 모드 켜기');
+    themeBtn.setAttribute('aria-pressed', String(dark));
+  }
+  syncTheme();
+  themeBtn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch(e) {}
+    syncTheme();
+  });
+</script>
+</body>
+</html>
